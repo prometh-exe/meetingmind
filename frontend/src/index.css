@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #C84B1A #EDE8DC;
+  }
+  *::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  *::-webkit-scrollbar-track {
+    background: #EDE8DC;
+  }
+  *::-webkit-scrollbar-thumb {
+    background-color: #C84B1A;
+    border-radius: 2px;
+  }
+  ::selection {
+    background-color: rgba(200, 75, 26, 0.2);
+    color: #2B1F0E;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-surface-400/20 rounded-2xl shadow-glass;
+  }
+  .glass-card-sm {
+    @apply bg-white/70 backdrop-blur-md border border-surface-400/20 rounded-xl shadow-glass-sm;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 px-2.5 py-1 text-xs font-medium rounded-full;
+  }
+  .badge-critical {
+    @apply badge bg-red-50 text-red-700 border border-red-200;
+  }
+  .badge-high {
+    @apply badge bg-orange-50 text-orange-700 border border-orange-200;
+  }
+  .badge-medium {
+    @apply badge bg-amber-50 text-amber-700 border border-amber-200;
+  }
+  .badge-low {
+    @apply badge bg-stone-100 text-stone-600 border border-stone-200;
+  }
+  .badge-success {
+    @apply badge bg-emerald-50 text-emerald-700 border border-emerald-200;
+  }
+  .badge-warning {
+    @apply badge bg-amber-50 text-amber-700 border border-amber-200;
+  }
+  .badge-error {
+    @apply badge bg-red-50 text-red-700 border border-red-200;
+  }
+  .btn-primary {
+    @apply px-6 py-3 bg-accent-violet hover:bg-accent-violet-light text-white font-semibold rounded-xl
+           transition-all duration-200 hover:shadow-glow-violet active:scale-[0.98] disabled:opacity-50
+           disabled:cursor-not-allowed disabled:hover:shadow-none;
+  }
+  .btn-secondary {
+    @apply px-4 py-2 bg-white/60 hover:bg-white text-surface-800 font-medium rounded-lg
+           border border-surface-400/30 transition-all duration-200 active:scale-[0.98]
+           hover:border-accent-violet/40;
+  }
+  .input-field {
+    @apply bg-white/80 border border-surface-400/30 rounded-xl px-4 py-3 text-surface-800
+           placeholder-surface-500 focus:outline-none focus:border-accent-violet/60 focus:ring-2
+           focus:ring-accent-violet/20 transition-all duration-200;
+  }
+  .section-title {
+    @apply text-lg font-semibold text-surface-800 flex items-center gap-2;
+  }
+  .shimmer-bg {
+    background: linear-gradient(90deg, transparent 0%, rgba(200,75,26,0.06) 50%, transparent 100%);
+    background-size: 200% 100%;
+    @apply animate-shimmer;
+  }
+}

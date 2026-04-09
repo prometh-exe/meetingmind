@@ -1,0 +1,65 @@
+Sarah Chen: Good morning everyone. Let's get started with our Q2 planning session. We have a lot to cover today — mobile launch timeline, backend performance, and hiring.
+
+James Rodriguez: Morning Sarah. Before we dive in, I wanted to flag that the mobile team is still waiting on the API specs from backend. We've been blocked for three days now.
+
+Sarah Chen: That's concerning. Marcus, can you give us an update on the API documentation?
+
+Marcus Thompson: Sure. We're about 80% done with the API documentation. The authentication endpoints are complete and tested, but we still need to finalize the data sync endpoints and the real-time notification API. I'd say we need another week to get everything documented and reviewed.
+
+Sarah Chen: A week is too long. The mobile team needs to start integration testing by next Wednesday at the latest. Can we prioritize and get at least the critical endpoints documented first?
+
+Marcus Thompson: I can pull in Dev from the platform team to help. If we pair on it, I think we can have the data sync docs done by Friday. The notification API can follow early next week.
+
+Lisa Park: That would be great. My mobile team has been blocked on the offline sync feature specifically. If we get those specs by Friday, we can start coding over the weekend and have something testable by mid-next-week.
+
+James Rodriguez: I want to raise another concern while we're on blockers. Our test coverage on the payment module dropped to 62% last sprint. We agreed on an 80% minimum threshold at the architecture review. That's a significant regression and a launch risk.
+
+Sarah Chen: Agreed. That's not acceptable. Who was responsible for the payment module testing last sprint?
+
+Marcus Thompson: That was mostly on my team. We got pulled into the API documentation work and the database migration, so testing got deprioritized. My fault — I should have flagged the tradeoff earlier. I'll make sure we get back to 80% coverage this sprint. I'll assign two engineers specifically to write the missing test cases.
+
+Sarah Chen: Let's make that a firm commitment. 80% coverage on the payment module by end of sprint 14, which is May 9th. No exceptions. James, can you set up a coverage dashboard so we can track this daily?
+
+James Rodriguez: Already on it. I'll have a Grafana dashboard configured by tomorrow showing coverage trends for all critical modules.
+
+Lisa Park: On a related note, I've been evaluating analytics platforms for the mobile app. I've narrowed it down to three vendors — Amplitude, Mixpanel, and a custom solution using Snowflake plus our own event pipeline. Based on the two-week trial, I'm recommending Amplitude. Their funnel analysis and cohort tools are significantly better than Mixpanel for our use case.
+
+James Rodriguez: I'd push back slightly on that. Mixpanel's pricing is substantially better at our projected scale — we'd save about $40K annually. And their API is more flexible for custom integrations.
+
+Sarah Chen: Both valid points. Let's not make this decision today without seeing the full numbers. Lisa, can you put together a detailed comparison document with pricing projections at our expected scale, feature gaps, integration effort estimates, and total cost of ownership over two years? We'll make the final call at next week's meeting.
+
+Lisa Park: Sure, I'll have that comparison document ready by Thursday so everyone has time to review before the meeting.
+
+Sarah Chen: Great. Now let's talk about the launch timeline. We originally committed to May 15th for the full mobile app launch. Given the API documentation delays and the payment testing regression, are we still on track?
+
+Marcus Thompson: Honestly, with the API delays and the testing gap, I think a May 15th full launch is risky. We'd be cutting it extremely close. My realistic estimate is May 22nd for a fully tested, production-ready release.
+
+James Rodriguez: That's going to impact the marketing campaign significantly. We've already committed to media partners and influencers for a May 15th announcement. We have paid placements that can't be moved without financial penalties.
+
+Sarah Chen: We need to figure this out without either shipping broken software or blowing the marketing budget. What about a phased launch? Core features — authentication, browsing, basic transactions — on May 15th for the marketing push. Then the full feature set including offline sync, notifications, and advanced analytics on May 22nd?
+
+Lisa Park: That could work from a product perspective. We'd need to clearly scope exactly what goes in phase one versus phase two. I can have a feature breakdown document ready by Monday.
+
+James Rodriguez: I can work with the marketing team to adjust the messaging for a phased approach. Actually, the "sneak peek" angle might generate even more buzz than a single launch. Let's go with that plan.
+
+Sarah Chen: Good, let's lock that in. Phased launch — core features May 15th, full release May 22nd. James, coordinate with marketing on the adjusted timeline and messaging by Wednesday. Lisa, define the phase one and phase two feature sets with clear acceptance criteria by Monday. Marcus, the API specs are now the absolute top priority — Friday deadline for data sync, no slipping.
+
+Marcus Thompson: Got it. I'll clear my calendar and focus exclusively on this.
+
+Sarah Chen: One more infrastructure item — we need someone to set up the staging environment for the mobile backend. It needs to mirror production as closely as possible, including the CDN configuration and the rate limiting rules.
+
+Marcus Thompson: I'll handle the staging setup. Should have it ready and verified by mid next week, say Wednesday.
+
+Sarah Chen: Also, we haven't discussed the customer support readiness. We need training materials and runbooks for the support team before launch. Who can own that?
+
+James Rodriguez: I'll take that on. I'll work with Lisa's team to document the most common user flows and create a troubleshooting guide. Should have a first draft by May 10th.
+
+Sarah Chen: Perfect. Let me summarize the key decisions. One — we're doing a phased launch, May 15th for core, May 22nd for full. Two — API documentation is top priority with a hard Friday deadline. Three — payment module test coverage must hit 80% by end of sprint 14. And four — we'll defer the analytics platform decision to next week pending Lisa's comparison.
+
+Sarah Chen: Are there any other items before we wrap up?
+
+Lisa Park: One thing — the Android development timeline. We haven't discussed when we start the Android version. Should we table that for the next planning session?
+
+Sarah Chen: Yes, let's defer Android planning to the next quarterly review. We need to nail the iOS launch first.
+
+Sarah Chen: Great. Let's sync again on Friday to check progress on the API specs and staging environment. Meeting adjourned. Thanks everyone.

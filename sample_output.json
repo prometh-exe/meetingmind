@@ -1,0 +1,328 @@
+{
+  "metadata": {
+    "title": "Q2 Mobile Launch Planning Review",
+    "date": "2026-04-09",
+    "estimated_duration": "45 minutes",
+    "word_count": 892,
+    "processed_at": "2026-04-09T09:30:00.000Z"
+  },
+  "participants": [
+    {
+      "id": "sarah_chen",
+      "display_name": "Sarah Chen",
+      "aliases": ["Sarah"],
+      "role": "Project Lead / Meeting Facilitator",
+      "speaking_weight": 35
+    },
+    {
+      "id": "james_rodriguez",
+      "display_name": "James Rodriguez",
+      "aliases": ["James"],
+      "role": "Engineering Manager",
+      "speaking_weight": 25
+    },
+    {
+      "id": "marcus_thompson",
+      "display_name": "Marcus Thompson",
+      "aliases": ["Marcus"],
+      "role": "Backend/Infrastructure Lead",
+      "speaking_weight": 25
+    },
+    {
+      "id": "lisa_park",
+      "display_name": "Lisa Park",
+      "aliases": ["Lisa"],
+      "role": "Product Manager / Mobile Lead",
+      "speaking_weight": 15
+    }
+  ],
+  "summary": {
+    "executive": "The team decided on a phased mobile app launch — core features on May 15th for marketing commitments, with the full release on May 22nd. API documentation for the data sync endpoints is now the top priority with a hard Friday deadline. Payment module test coverage must return to the 80% threshold by sprint 14. The analytics platform decision between Amplitude and Mixpanel was deferred to next week pending a detailed cost-benefit comparison from Lisa.",
+    "discussion_arc": "The meeting opened with immediate discussion of blocking API documentation delays affecting the mobile team. The conversation escalated when test coverage regressions were surfaced, revealing resource allocation tensions between documentation and quality work. A pivot toward timeline risk led to the creative solution of a phased launch approach. The tone shifted positively when the team aligned around clear deadlines and ownership for all critical items. The session closed with a comprehensive summary of four key decisions and deferred Android planning.",
+    "sentiment": "mixed"
+  },
+  "key_decisions": [
+    {
+      "id": "dec_001",
+      "decision": "The team will implement a phased mobile app launch with core features on May 15th and full release on May 22nd.",
+      "made_by": ["sarah_chen", "james_rodriguez", "lisa_park"],
+      "rationale": "A single May 15th launch was deemed too risky given API and testing delays, but marketing commitments with media partners prevented a full delay. The phased approach satisfies both constraints.",
+      "impact": "high",
+      "timestamp_hint": "Let's go with that plan"
+    },
+    {
+      "id": "dec_002",
+      "decision": "API documentation for data sync endpoints is the top priority with a hard Friday deadline.",
+      "made_by": ["sarah_chen", "marcus_thompson"],
+      "rationale": "The mobile team has been blocked for three days, and integration testing must start by next Wednesday to meet the May 15th phase one deadline.",
+      "impact": "high",
+      "timestamp_hint": "Marcus, the API specs are now the absolute top priority — Friday deadline for data sync, no slipping"
+    },
+    {
+      "id": "dec_003",
+      "decision": "Payment module test coverage must return to 80% minimum by end of sprint 14 (May 9th).",
+      "made_by": ["sarah_chen", "marcus_thompson"],
+      "rationale": "Coverage dropped to 62% due to resource reallocation, violating the team's agreed 80% threshold and creating launch risk.",
+      "impact": "high",
+      "timestamp_hint": "Let's make that a firm commitment. 80% coverage on the payment module by end of sprint 14"
+    },
+    {
+      "id": "dec_004",
+      "decision": "The analytics platform decision is deferred to next week's meeting pending Lisa's comparison document.",
+      "made_by": ["sarah_chen"],
+      "rationale": "Both Amplitude and Mixpanel have valid merits — Amplitude for features, Mixpanel for pricing. A data-driven comparison is needed before committing.",
+      "impact": "medium",
+      "timestamp_hint": "Let's not make this decision today without seeing the full numbers"
+    }
+  ],
+  "action_items": [
+    {
+      "id": "ai_001",
+      "task": "Complete and deliver the data sync API documentation by Friday with Dev from the platform team assisting.",
+      "owner_id": "marcus_thompson",
+      "owner_display": "Marcus Thompson",
+      "collaborators": ["lisa_park"],
+      "priority": "critical",
+      "deadline": "Friday",
+      "deadline_confidence": "explicit",
+      "source_quote": "I can pull in Dev from the platform team to help. If we pair on it, I think we can have the data sync docs done by Friday.",
+      "status": "open",
+      "tags": ["api", "documentation", "mobile-blocker"]
+    },
+    {
+      "id": "ai_002",
+      "task": "Restore payment module test coverage to 80% minimum by assigning two engineers to write missing test cases this sprint.",
+      "owner_id": "marcus_thompson",
+      "owner_display": "Marcus Thompson",
+      "collaborators": [],
+      "priority": "high",
+      "deadline": "End of sprint 14 (May 9th)",
+      "deadline_confidence": "explicit",
+      "source_quote": "I'll make sure we get back to 80% coverage this sprint. I'll assign two engineers specifically to write the missing test cases.",
+      "status": "open",
+      "tags": ["testing", "quality", "payment-module"]
+    },
+    {
+      "id": "ai_003",
+      "task": "Configure a Grafana dashboard showing daily test coverage trends for all critical modules by tomorrow.",
+      "owner_id": "james_rodriguez",
+      "owner_display": "James Rodriguez",
+      "collaborators": [],
+      "priority": "high",
+      "deadline": "Tomorrow",
+      "deadline_confidence": "explicit",
+      "source_quote": "Already on it. I'll have a Grafana dashboard configured by tomorrow showing coverage trends for all critical modules.",
+      "status": "open",
+      "tags": ["monitoring", "testing", "devops"]
+    },
+    {
+      "id": "ai_004",
+      "task": "Prepare a detailed analytics platform comparison document with pricing, features, integration effort, and two-year TCO by Thursday.",
+      "owner_id": "lisa_park",
+      "owner_display": "Lisa Park",
+      "collaborators": [],
+      "priority": "medium",
+      "deadline": "Thursday",
+      "deadline_confidence": "explicit",
+      "source_quote": "Sure, I'll have that comparison document ready by Thursday so everyone has time to review before the meeting.",
+      "status": "open",
+      "tags": ["analytics", "vendor-evaluation", "research"]
+    },
+    {
+      "id": "ai_005",
+      "task": "Define the phase one and phase two feature sets for the phased mobile launch with clear acceptance criteria by Monday.",
+      "owner_id": "lisa_park",
+      "owner_display": "Lisa Park",
+      "collaborators": [],
+      "priority": "critical",
+      "deadline": "Monday",
+      "deadline_confidence": "explicit",
+      "source_quote": "Lisa, define the phase one and phase two feature sets with clear acceptance criteria by Monday.",
+      "status": "open",
+      "tags": ["product", "mobile-launch", "scoping"]
+    },
+    {
+      "id": "ai_006",
+      "task": "Coordinate with the marketing team to adjust the campaign timeline and messaging for the phased launch approach by Wednesday.",
+      "owner_id": "james_rodriguez",
+      "owner_display": "James Rodriguez",
+      "collaborators": [],
+      "priority": "high",
+      "deadline": "Wednesday",
+      "deadline_confidence": "explicit",
+      "source_quote": "James, coordinate with marketing on the adjusted timeline and messaging by Wednesday.",
+      "status": "open",
+      "tags": ["marketing", "launch", "communications"]
+    },
+    {
+      "id": "ai_007",
+      "task": "Set up and verify the staging environment for the mobile backend mirroring production CDN and rate limiting by Wednesday.",
+      "owner_id": "marcus_thompson",
+      "owner_display": "Marcus Thompson",
+      "collaborators": [],
+      "priority": "high",
+      "deadline": "Next Wednesday",
+      "deadline_confidence": "explicit",
+      "source_quote": "I'll handle the staging setup. Should have it ready and verified by mid next week, say Wednesday.",
+      "status": "open",
+      "tags": ["infrastructure", "staging", "devops"]
+    },
+    {
+      "id": "ai_008",
+      "task": "Create customer support training materials and troubleshooting runbooks documenting common user flows with a first draft by May 10th.",
+      "owner_id": "james_rodriguez",
+      "owner_display": "James Rodriguez",
+      "collaborators": ["lisa_park"],
+      "priority": "medium",
+      "deadline": "May 10th",
+      "deadline_confidence": "explicit",
+      "source_quote": "I'll take that on. I'll work with Lisa's team to document the most common user flows and create a troubleshooting guide.",
+      "status": "open",
+      "tags": ["support", "documentation", "training"]
+    }
+  ],
+  "speaker_insights": [
+    {
+      "participant_id": "sarah_chen",
+      "concerns_raised": [
+        "API documentation timeline is too long and blocking mobile team",
+        "Payment module test coverage regression is unacceptable and a launch risk",
+        "Full May 15th launch is too risky given current delays"
+      ],
+      "commitments_made": [
+        "Will facilitate Friday progress check meeting"
+      ],
+      "questions_unresolved": [],
+      "engagement_level": "high"
+    },
+    {
+      "participant_id": "james_rodriguez",
+      "concerns_raised": [
+        "Payment module test coverage dropped to 62%, below the 80% threshold",
+        "Marketing campaign is already committed to media partners for May 15th",
+        "Mixpanel pricing may be better than Amplitude at projected scale"
+      ],
+      "commitments_made": [
+        "Configure Grafana test coverage dashboard by tomorrow",
+        "Coordinate with marketing on phased launch messaging by Wednesday",
+        "Create customer support training materials by May 10th"
+      ],
+      "questions_unresolved": [],
+      "engagement_level": "high"
+    },
+    {
+      "participant_id": "marcus_thompson",
+      "concerns_raised": [
+        "Full May 15th launch is realistically May 22nd given delays",
+        "Team was stretched thin between documentation and testing work"
+      ],
+      "commitments_made": [
+        "Deliver data sync API documentation by Friday",
+        "Restore payment module test coverage to 80% by sprint 14",
+        "Set up staging environment by next Wednesday"
+      ],
+      "questions_unresolved": [],
+      "engagement_level": "high"
+    },
+    {
+      "participant_id": "lisa_park",
+      "concerns_raised": [
+        "Mobile team has been blocked on offline sync for three days",
+        "Android development timeline has not been discussed"
+      ],
+      "commitments_made": [
+        "Prepare analytics platform comparison document by Thursday",
+        "Define phase one and phase two feature sets by Monday"
+      ],
+      "questions_unresolved": [
+        "When should Android development begin?"
+      ],
+      "engagement_level": "medium"
+    }
+  ],
+  "risks_and_blockers": [
+    {
+      "id": "risk_001",
+      "description": "API documentation delay is directly blocking mobile team integration testing, threatening the May 15th phase one launch.",
+      "severity": "critical",
+      "owner_id": "marcus_thompson",
+      "mitigation_suggested": "Marcus has committed to pairing with Dev to deliver data sync docs by Friday. Daily standups should track this until resolved."
+    },
+    {
+      "id": "risk_002",
+      "description": "Payment module test coverage at 62% creates significant quality risk for a customer-facing feature handling financial transactions.",
+      "severity": "high",
+      "owner_id": "marcus_thompson",
+      "mitigation_suggested": "Two dedicated engineers assigned to testing. Set up a daily coverage report via the Grafana dashboard James is building."
+    },
+    {
+      "id": "risk_003",
+      "description": "Phased launch adds coordination complexity between engineering, product, and marketing with tight timelines.",
+      "severity": "medium",
+      "owner_id": null,
+      "mitigation_suggested": "Establish a clear phase one feature freeze date and ensure all three teams are using the same feature breakdown document."
+    },
+    {
+      "id": "risk_004",
+      "description": "Marketing partners may have limited flexibility on May 15th paid placements, creating potential financial exposure if phase one slips.",
+      "severity": "medium",
+      "owner_id": "james_rodriguez",
+      "mitigation_suggested": "James should immediately confirm with media partners which placements can be repositioned and which are fixed."
+    }
+  ],
+  "follow_up_topics": [
+    "Android development timeline and resource planning",
+    "Final analytics platform vendor decision (pending Lisa's comparison)",
+    "Q3 hiring plan for two additional frontend developers"
+  ],
+  "agent_trace": [
+    {
+      "agent": "SpeakerAgent",
+      "status": "success",
+      "duration_ms": 1243,
+      "notes": "Identified 4 participants"
+    },
+    {
+      "agent": "ContextAgent",
+      "status": "success",
+      "duration_ms": 1856,
+      "notes": "Identified 5 segments, sentiment: mixed"
+    },
+    {
+      "agent": "DecisionAgent",
+      "status": "success",
+      "duration_ms": 2102,
+      "notes": "Extracted 4 finalized decisions"
+    },
+    {
+      "agent": "ActionAgent",
+      "status": "success",
+      "duration_ms": 2445,
+      "notes": "Extracted 8 action items"
+    },
+    {
+      "agent": "OwnershipAgent",
+      "status": "success",
+      "duration_ms": 1534,
+      "notes": "Assigned 8/8 owners."
+    },
+    {
+      "agent": "PriorityAgent",
+      "status": "success",
+      "duration_ms": 1789,
+      "notes": "Prioritized 8 items (2 critical). Identified 4 risks."
+    },
+    {
+      "agent": "SummaryAgent",
+      "status": "success",
+      "duration_ms": 2234,
+      "notes": "Generated executive summary, 4 speaker insights, 3 follow-up topics"
+    },
+    {
+      "agent": "ValidationAgent",
+      "status": "success",
+      "duration_ms": 45,
+      "notes": "All validations passed — no corrections needed."
+    }
+  ]
+}
