@@ -2,6 +2,8 @@
 
 An AI-powered platform that transforms raw meeting transcripts into structured, actionable intelligence reports through an 8-agent sequential pipeline.
 
+![MeetingMind App Demo](demo.webp)
+
 ## Table of Contents
 
 - [Quick Start](#quick-start)
